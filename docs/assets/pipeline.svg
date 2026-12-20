@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210">
+  <rect width="1200" height="210" rx="14" fill="#FFFFFF" stroke="#E4E4E0" stroke-width="2"/>
+  <text x="36" y="38" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F3D5E">END-TO-END POSITIONING &amp; CALIBRATION PIPELINE</text>
+
+  <!-- Stage 1 -->
+  <rect x="36" y="62" width="196" height="114" rx="10" fill="#F8F7F4" stroke="#CBD5E1"/>
+  <text x="52" y="90" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">01 · ACQUIRE</text>
+  <text x="52" y="114" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#18181B">Android CellInfo</text>
+  <text x="52" y="136" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#52525B">Consent-based Serving</text>
+  <text x="52" y="154" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#52525B">+ Neighbour + GNSS</text>
+
+  <path d="M238 119 L264 119" stroke="#1E6091" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M258 113 L265 119 L258 125" fill="none" stroke="#1E6091" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2 -->
+  <rect x="270" y="62" width="196" height="114" rx="10" fill="#F8F7F4" stroke="#CBD5E1"/>
+  <text x="286" y="90" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">02 · CALIBRATE</text>
+  <text x="286" y="114" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#18181B">Radio Propagation</text>
+  <text x="286" y="136" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#52525B">Per-cell centroids,</text>
+  <text x="286" y="154" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#52525B">path-loss n &amp; QC</text>
+
+  <path d="M472 119 L498 119" stroke="#1E6091" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M492 113 L499 119 L492 125" fill="none" stroke="#1E6091" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3 -->
+  <rect x="504" y="62" width="196" height="114" rx="10" fill="#F8F7F4" stroke="#CBD5E1"/>
+  <text x="520" y="90" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">03 · BASELINE</text>
+  <text x="520" y="114" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#18181B">Physics Engine</text>
+  <text x="520" y="136" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#52525B">Weighted centroid &amp;</text>
+  <text x="520" y="154" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#52525B">multilateration (PyProj)</text>
+
+  <path d="M706 119 L732 119" stroke="#1E6091" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M726 113 L733 119 L726 125" fill="none" stroke="#1E6091" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 4 -->
+  <rect x="738" y="62" width="196" height="114" rx="10" fill="#F8F7F4" stroke="#CBD5E1"/>
+  <text x="754" y="90" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">04 · REFINE</text>
+  <text x="754" y="114" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#18181B">ML Residuals</text>
+  <text x="754" y="136" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#52525B">RF / XGBoost (ΔE, ΔN)</text>
+  <text x="754" y="154" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#52525B">with ΔRSRP features</text>
+
+  <path d="M940 119 L966 119" stroke="#1E6091" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M960 113 L967 119 L960 125" fill="none" stroke="#1E6091" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 5 -->
+  <rect x="972" y="62" width="192" height="114" rx="10" fill="#0F3D5E"/>
+  <text x="988" y="90" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#93C5FD">05 · QUANTIFY</text>
+  <text x="988" y="114" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#FFFFFF">Conformal Set</text>
+  <text x="988" y="136" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0">Error radius, provenance</text>
+  <text x="988" y="154" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0">&amp; OOD abstention</text>
+</svg>

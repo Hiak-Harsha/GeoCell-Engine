@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F7F4"/>
+      <stop offset="100%" stop-color="#EEF2F6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F3D5E"/>
+      <stop offset="100%" stop-color="#1E6091"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)" stroke="#E4E4E0" stroke-width="2"/>
+
+  <!-- Tower / Signal Icon -->
+  <rect x="48" y="44" width="64" height="64" rx="14" fill="url(#accent)"/>
+  <circle cx="80" cy="70" r="4" fill="#FFFFFF"/>
+  <path d="M80 74 L70 96 M80 74 L90 96 M74 88 L86 88" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M68 62 A16 16 0 0 0 68 82" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+  <path d="M92 62 A16 16 0 0 1 92 82" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+  <path d="M61 56 A25 25 0 0 0 61 88" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M99 56 A25 25 0 0 1 99 88" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+  <text x="132" y="74" font-family="Georgia, Cambria, serif" font-size="38" font-weight="700" fill="#18181B">GeoCell-Engine</text>
+  <text x="132" y="104" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#52525B">MNGRE · Crowd-Calibrated Radio Mapping · Physics-Informed ML · Conformal Uncertainty</text>
+
+  <!-- Pillar 1 -->
+  <g transform="translate(48, 144)">
+    <rect width="255" height="128" rx="12" fill="#FFFFFF" stroke="#E4E4E0"/>
+    <text x="20" y="34" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F3D5E">RADIO MAPPING</text>
+    <text x="20" y="64" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#18181B">Calibrated</text>
+    <text x="20" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#52525B">Per-cell tower centroids &amp;</text>
+    <text x="20" y="108" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#52525B">path-loss exponents (n)</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(328, 144)">
+    <rect width="255" height="128" rx="12" fill="#FFFFFF" stroke="#E4E4E0"/>
+    <text x="20" y="34" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F3D5E">NORMALISATION</text>
+    <text x="20" y="64" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#18181B">Cross-Device</text>
+    <text x="20" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#52525B">ΔRSRP / ΔRSRQ features</text>
+    <text x="20" y="108" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#52525B">&amp; device holdout validation</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(608, 144)">
+    <rect width="255" height="128" rx="12" fill="#FFFFFF" stroke="#E4E4E0"/>
+    <text x="20" y="34" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F3D5E">ML CORRECTION</text>
+    <text x="20" y="64" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#18181B">(ΔE, ΔN)</text>
+    <text x="20" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#52525B">Random Forest / XGBoost</text>
+    <text x="20" y="108" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#52525B">residuals in local metres</text>
+  </g>
+
+  <!-- Pillar 4 -->
+  <g transform="translate(888, 144)">
+    <rect width="264" height="128" rx="12" fill="#FFFFFF" stroke="#E4E4E0"/>
+    <text x="20" y="34" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F3D5E">UNCERTAINTY</text>
+    <text x="20" y="64" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#18181B">Conformal</text>
+    <text x="20" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#52525B">Calibrated error radii &amp;</text>
+    <text x="20" y="108" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#52525B">explicit OOD abstention</text>
+  </g>
+</svg>
