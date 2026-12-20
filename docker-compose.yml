@@ -1,0 +1,45 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: mngre-postgis
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-mngre}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mngre_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-mngre}
+    ports:
+      - "5432:5432"
+    volumes:
+      - mngre_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-mngre}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    container_name: mngre-backend
+    environment:
+      MNGRE_DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-mngre}:${POSTGRES_PASSWORD:-mngre_dev_password}@db:5432/${POSTGRES_DB:-mngre}
+      MNGRE_SECRET_KEY: ${MNGRE_SECRET_KEY:-change-me-in-production-use-32-plus-bytes}
+      MNGRE_PSEUDONYM_SALT: ${MNGRE_PSEUDONYM_SALT:-change-me-salt-for-device-hashing}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/frontend.Dockerfile
+    container_name: mngre-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  mngre_pgdata:
